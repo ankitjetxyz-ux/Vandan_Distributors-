@@ -459,7 +459,6 @@ flowchart LR
 
 No custom Next.js output directory is required.
 
-<img width="1916" height="1078" alt="image" src="https://github.com/user-attachments/assets/02e2ed8e-55c4-46da-8b0d-aa28702daea4" />
 
 # Quality checklist
 
@@ -486,6 +485,9 @@ No custom Next.js output directory is required.
 ---
 
 <div align="center">
+
+<img width="1916" height="1078" alt="image" src="https://github.com/user-attachments/assets/02e2ed8e-55c4-46da-8b0d-aa28702daea4" />
+
 
 **Vandan Distributors**
 
