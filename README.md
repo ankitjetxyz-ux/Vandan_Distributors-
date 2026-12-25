@@ -436,6 +436,8 @@ npm run build
 npm start
 ```
 
+
+
 A successful build creates an optimized Next.js application. `npm start` serves the production build locally, typically at `http://localhost:3000` unless Next.js reports another port.
 
 ## Deploying to Vercel
@@ -456,6 +458,8 @@ flowchart LR
 6. Verify the website routes, brochure downloads, image paths, sitemap, and robots file.
 
 No custom Next.js output directory is required.
+
+<img width="1916" height="1078" alt="image" src="https://github.com/user-attachments/assets/02e2ed8e-55c4-46da-8b0d-aa28702daea4" />
 
 # Quality checklist
 
